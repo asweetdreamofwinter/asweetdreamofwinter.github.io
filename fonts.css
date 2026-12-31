@@ -1,0 +1,3 @@
+@font-face { font-family: "KoPub"; font-weight: 400; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/font-kopubworld@1.0.3/fonts/KoPubWorld-Batang-Medium.woff2") format("woff2"); }
+@font-face { font-family: "KoPub"; font-weight: 700; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/font-kopubworld@1.0.3/fonts/KoPubWorld-Batang-Bold.woff2") format("woff2"); }
+:root { --font: "KoPub", "KoPubWorldBatang", "KoPubWorld Batang", "Noto Serif KR", "Apple SD Gothic Neo", serif; }

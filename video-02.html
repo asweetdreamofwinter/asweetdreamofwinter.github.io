@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>영상</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- 영상 작품용. 복사해서 새 작품을 만들 때 data-work를 새 파일 이름으로 바꾸세요. -->
+<body class="page" data-work="video-02.html">
+  <header class="head sky">
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <a class="back" href="part-video.html">영상 목록</a>
+    <div class="work-head">
+      <h1 data-work-info="title"></h1>
+      <p data-work-info="author"></p>
+      <p class="warn" data-work-info="warn"></p>
+    </div>
+    <img class="edge" src="img/edge.webp" alt="">
+  </header>
+  <main class="body">
+    <div class="work wide">
+      <!-- 유튜브 없이 영상 파일을 직접 넣는 방식. src에 파일 이름을 적으세요. 10MB 이하를 권합니다.
+           표지 그림을 쓰려면 poster="표지.jpg" 를 덧붙이세요. -->
+      <video class="film" src="video-02.mp4" controls controlslist="nodownload" playsinline preload="metadata"></video>
+      <section class="after">
+        <h2>작가 후기</h2>
+        <p>후기를 적습니다. 필요 없으면 이 부분을 통째로 지우세요.</p>
+      </section>
+    </div>
+  </main>
+  <nav id="work-nav" class="sky" aria-label="작품 이동"></nav>
+  <script src="works.js"></script>
+  <script src="snow.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

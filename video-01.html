@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>영상</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- 영상 작품용. 복사해서 새 작품을 만들 때 data-work를 새 파일 이름으로 바꾸세요. -->
+<body class="page" data-work="video-01.html">
+  <header class="head sky">
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <a class="back" href="part-video.html">영상 목록</a>
+    <div class="work-head">
+      <h1 data-work-info="title"></h1>
+      <p data-work-info="author"></p>
+      <p class="warn" data-work-info="warn"></p>
+    </div>
+    <img class="edge" src="img/edge.webp" alt="">
+  </header>
+  <main class="body">
+    <div class="work wide">
+      <!-- 유튜브 주소 watch?v= 뒤의 11자리를 data-youtube에 넣으세요.
+           표지 그림을 쓰려면 button 바로 위에 <img src="표지.jpg" alt=""> 를 넣으세요. -->
+      <div class="film" data-youtube="영상ID">
+        <button class="play" type="button" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></button>
+      </div>
+      <section class="after">
+        <h2>작가 후기</h2>
+        <p>후기를 적습니다. 필요 없으면 이 부분을 통째로 지우세요.</p>
+      </section>
+    </div>
+  </main>
+  <nav id="work-nav" class="sky" aria-label="작품 이동"></nav>
+  <script src="works.js"></script>
+  <script src="snow.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>그림</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="art.css">
+</head>
+<!-- 그림 작품용. 보는 방식은 works.js의 view에서 고릅니다. -->
+<body data-work="art-02.html">
+  <header class="bar">
+    <a class="icon" href="part-art.html" aria-label="그림 목록으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <a href="index.html#choose" data-book="title"></a>
+  </header>
+
+  <article class="post">
+    <header class="post-head">
+      <a class="series" href="part-art.html">그림</a>
+      <h1 data-work-info="title"></h1>
+      <p class="warn" data-work-info="warn"></p>
+      <p class="author" data-work-info="author"></p>
+    </header>
+
+    <div class="pages">
+      <!-- 아래 상자를 지우고 이런 줄을 장수만큼 넣으세요.
+      <img src="art-02-1.jpg" alt="그림 내용을 짧게 설명">
+      -->
+      <div class="placeholder">그림 1</div>
+      <div class="placeholder">그림 2</div>
+      <div class="placeholder">그림 3</div>
+    </div>
+
+    <section class="after">
+      <h2>작가 후기</h2>
+      <p>후기를 적습니다. 필요 없으면 이 부분을 통째로 지우세요.</p>
+    </section>
+  </article>
+
+  <nav class="tools" aria-label="그림 도구">
+    <button type="button" id="left" aria-label="이전 그림"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a href="part-art.html" aria-label="그림 목록"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></a>
+    <span class="count" aria-live="polite"></span>
+    <button type="button" id="right" aria-label="다음 그림"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </nav>
+  <script src="works.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

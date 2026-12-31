@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>한 겨울밤의 꿈</title>
+  <!-- SNS 공유 미리보기. 비밀번호를 몰라도 보입니다. -->
+  <meta property="og:title" content="한 겨울밤의 꿈">
+  <meta property="og:description" content=": a sweet dream of winter">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage sky">
+    <img class="trees" src="img/trees.webp" alt="">
+    <img class="field" src="img/snowfield.webp" alt="">
+    <canvas class="snow" aria-hidden="true"></canvas>
+
+    <div class="book">
+      <h1 data-book="title"></h1>
+      <p data-book="subtitle"></p>
+    </div>
+
+    <!-- 스크롤하면 나타나는 선택 화면 -->
+    <nav id="choose" aria-label="작품 종류">
+      <a href="part-text.html" style="--i:0">글<svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M2 12 Q25 4 48 11 T98 8"/></svg></a>
+      <a href="part-art.html" style="--i:1">그림<svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M2 12 Q25 4 48 11 T98 8"/></svg></a>
+      <a href="part-video.html" style="--i:2">영상<svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M2 12 Q25 4 48 11 T98 8"/></svg></a>
+    </nav>
+    <a class="credit-link" href="credits.html">만든 사람들</a>
+    <button class="hint" type="button" aria-label="아래로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+  </main>
+  <script src="works.js"></script>
+  <script src="snow.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

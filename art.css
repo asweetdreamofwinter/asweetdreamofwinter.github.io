@@ -1,0 +1,44 @@
+/* 그림 페이지: 포스타입 포스트 화면과 같은 배치 */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; background: #fff; }
+body { color: #25282f; font: 400 16px/1.8 var(--font); word-break: keep-all; overflow-wrap: anywhere; padding-bottom: 112px; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible, .pages:focus-visible { outline: 3px solid #89A7C8; outline-offset: 2px; border-radius: 6px; }
+svg { display: block; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.bar { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 6px; height: 56px; padding: 0 12px; background: #fff; border-bottom: 1px solid #ebedf0; font-weight: 700; }
+.bar .icon { padding: 10px; }
+
+.post { max-width: 748px; margin: 0 auto; padding: 0 24px; }
+.post-head { padding: 64px 0 28px; border-bottom: 1px solid #ebedf0; }
+.post-head .series { font-size: 16px; }
+.post-head h1 { margin: 20px 0 10px; font-size: clamp(27px, 5vw, 36px); line-height: 1.4; }
+.post-head .warn { font-size: 16px; }
+.post-head .warn::before { content: "주의: "; font-weight: 700; }
+.post-head .author { margin-top: 22px; font-weight: 700; font-size: 15px; }
+
+/* 스크롤 방식 */
+.pages { margin: 48px 0 56px; }
+.pages img { display: block; width: 100%; height: auto; }
+.placeholder { display: grid; place-items: center; aspect-ratio: 3 / 4; background: #eef3f8; color: #4c6480; font-weight: 700; font-size: 20px; }
+.placeholder + .placeholder { border-top: 1px solid #fff; }
+
+/* 슬라이드 방식 */
+.slide .post { max-width: none; padding: 0; }
+.slide .post-head, .slide .after { max-width: 700px; width: calc(100% - 48px); margin-left: auto; margin-right: auto; }
+.slide .pages { display: flex; height: calc(100vh - 168px); height: calc(100svh - 168px); min-height: 320px; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; background: #f4f5f7; scroll-margin-top: 56px; cursor: pointer; }
+.slide .pages::-webkit-scrollbar { display: none; }
+.slide .pages > * { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: center; scroll-snap-stop: always; }
+.slide .placeholder { aspect-ratio: auto; background: linear-gradient(#eef3f8, #eef3f8) center / min(100%, calc((100svh - 168px) * .75)) 100% no-repeat; border: 0; }
+.slide .post-head { padding: 40px 0 24px; border: 0; }
+
+.after { margin-bottom: 40px; padding-top: 24px; border-top: 1px solid #ebedf0; }
+.slide .after { margin-top: 48px; border: 0; }
+.after h2 { font-size: 17px; }
+
+/* 아래에 떠 있는 알약 모양 도구 */
+.tools { position: fixed; z-index: 4; left: 50%; bottom: 28px; translate: -50% 0; display: flex; align-items: center; height: 56px; padding: 0 8px; background: #fff; border: 1px solid #e4e7ec; border-radius: 28px; box-shadow: 0 4px 16px rgba(20, 30, 50, .12); white-space: nowrap; }
+.tools a, .tools button { display: grid; place-items: center; min-width: 44px; height: 44px; border: 0; background: none; color: #25282f; font: inherit; cursor: pointer; border-radius: 22px; }
+.tools a:hover, .tools button:hover { background: #f1f3f6; }
+.tools [aria-disabled="true"], .tools button:disabled { color: #b7bcc5; pointer-events: none; }
+.tools .count { min-width: 64px; text-align: center; font-size: 15px; font-variant-numeric: tabular-nums; }
