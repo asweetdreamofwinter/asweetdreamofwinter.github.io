@@ -16,3 +16,15 @@
 }
 
 /* 이 아래에 CSS를 덧붙이면 다른 설정보다 먼저 적용됩니다. */
+
+/* ---------- 휴대폰에서 첫 화면 전환을 부드럽게 ---------- */
+.field, .trees { will-change: transform; }
+@media (max-width: 700px) {
+  .stage { --ease: cubic-bezier(.25, .7, .2, 1); }
+  /* 화면 밖까지 크게 그리던 눈밭을 필요한 만큼만 */
+  .field { --h: 76svh; width: 170vw; height: var(--h); margin-left: -85vw; top: calc(var(--start) - var(--h) * .053); object-fit: cover; object-position: 50% 0; }
+  .field, .trees { transition-duration: 1.4s, .8s; }
+  .book, #choose a { transition-duration: .5s, .9s; }
+  .inside .book { transition-delay: .35s; }
+  .inside #choose a { transition-delay: calc(.55s + var(--i) * .1s); }
+}
